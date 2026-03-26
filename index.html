@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Atef | Biochemistry Quiz Platform</title>
+  <meta name="description" content="منصة مراجعة الكيمياء الحيوية - Mohamed Atef | كويزات تفاعلية، شرح أهم الأسئلة، ومراجعة شاملة">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+</head>
+<body>
+
+<!-- ===== LANDING PAGE ===== -->
+<div id="landing-page">
+  <div class="landing-bg-particles">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+  
+  <div class="landing-content">
+    <div class="landing-avatar">🧬</div>
+    
+    <h1 class="landing-title">Mohamed Atef</h1>
+    <p class="landing-subtitle">منصة مراجعة الكيمياء الحيوية | Biochemistry Quiz Platform</p>
+    <p class="landing-desc">Field of Nursing · Dr. Hidi Azmy El Tahawy</p>
+    
+    <a href="https://www.tiktok.com/@mohmed..atef?_r=1&_t=ZS-9513Bp3OPUG" 
+       target="_blank" 
+       class="tiktok-btn" 
+       onclick="event.stopPropagation()">
+      <span style="font-size:1.3rem;">📱</span>
+      TikTok: @mohmed..atef
+    </a>
+    
+    <br>
+    
+    <button class="start-btn" onclick="showSection('main-menu')">
+      🚀 ابدأ المراجعة الآن
+    </button>
+    
+    <div style="margin-top:48px;display:flex;justify-content:center;gap:32px;flex-wrap:wrap;">
+      <div style="text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#6C63FF;">5</div>
+        <div style="font-size:0.8rem;color:var(--text-secondary);">محاضرات</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#FF6B6B;">80+</div>
+        <div style="font-size:0.8rem;color:var(--text-secondary);">سؤال كويز</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#4ECDC4;">20</div>
+        <div style="font-size:0.8rem;color:var(--text-secondary);">سؤال مجمع</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#FFD700;">30</div>
+        <div style="font-size:0.8rem;color:var(--text-secondary);">كوين مجاني</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== NAVIGATION ===== -->
+<nav id="main-nav" style="display:none;">
+  <div class="nav-content">
+    <div class="nav-brand">🧬 Mohamed Atef</div>
+    
+    <div class="nav-coins" onclick="showSection('main-menu')">
+      <span class="coin-icon">🪙</span>
+      <span class="coin-count">30</span>
+      <span class="coin-label">كوين</span>
+    </div>
+    
+    <button class="nav-home-btn" onclick="showSection('main-menu')">
+      🏠 الرئيسية
+    </button>
+  </div>
+</nav>
+
+<!-- ===== MAIN APP ===== -->
+<div id="main-app" style="display:none;">
+  
+  <!-- Main Menu -->
+  <div id="section-main-menu" class="section-view"></div>
+  
+  <!-- Review Select -->
+  <div id="section-review-select" class="section-view"></div>
+  
+  <!-- Review -->
+  <div id="section-review" class="section-view"></div>
+  
+  <!-- Quiz Select -->
+  <div id="section-quiz-select" class="section-view"></div>
+  
+  <!-- Quiz -->
+  <div id="section-quiz" class="section-view"></div>
+  
+  <!-- Mega Quiz -->
+  <div id="section-mega-quiz" class="section-view"></div>
+  
+  <!-- Explanations -->
+  <div id="section-explanations" class="section-view"></div>
+  
+  <!-- Similar -->
+  <div id="section-similar" class="section-view"></div>
+  
+  <!-- Essays -->
+  <div id="section-essays" class="section-view"></div>
+  
+  <!-- Glossary -->
+  <div id="section-glossary" class="section-view"></div>
+  
+  <!-- Footer -->
+  <footer style="text-align:center;padding:40px 16px;color:var(--text-secondary);font-size:0.82rem;border-top:1px solid var(--border);margin-top:40px;">
+    <div style="margin-bottom:8px;">
+      <a href="https://www.tiktok.com/@mohmed..atef?_r=1&_t=ZS-9513Bp3OPUG" target="_blank" style="color:var(--accent);text-decoration:none;font-weight:700;">📱 TikTok: @mohmed..atef</a>
+    </div>
+    <div style="margin-bottom:4px;">
+      Biochemistry Platform by <strong style="color:var(--text-primary);">Mohamed Atef</strong>
+    </div>
+    <div>Field of Nursing · Dr. Hidi Azmy El Tahawy · 2026</div>
+  </footer>
+</div>
+
+<!-- ===== COINS TOAST ===== -->
+<div id="coins-toast">
+  <span class="toast-icon">✨</span>
+  <div>
+    <div class="toast-coins">+30 كوين</div>
+    <div class="toast-text">مرحباً!</div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
